@@ -1,0 +1,7 @@
+#include<stdio.h>
+int main(){
+FILE*fp;
+fp=fopen("Josephine.txt","w");
+printf("fp,file with c\n");
+return 0;
+}
